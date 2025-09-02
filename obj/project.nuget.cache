@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZQ266/hc0G0skqOnZ8vCLd2drUWbxeJRphqKZBNPQGwBqCiJVW0tKqgfzQ0sQXGNceETBbsqeDyw70WMFxsCDA==",
+  "success": true,
+  "projectFilePath": "D:\\Coding Projects\\NoSkillLoss\\NoSkillLoss.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tomar\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.2\\microsoft.netframework.referenceassemblies.1.0.2.nupkg.sha512",
+    "C:\\Users\\tomar\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net472\\1.0.2\\microsoft.netframework.referenceassemblies.net472.1.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

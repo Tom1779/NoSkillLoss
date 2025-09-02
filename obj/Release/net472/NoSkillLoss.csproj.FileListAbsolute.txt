@@ -1,0 +1,16 @@
+D:\Coding Projects\NoSkillLoss\obj\Release\net472\NoSkillLoss.csproj.AssemblyReference.cache
+D:\Coding Projects\NoSkillLoss\obj\Release\net472\NoSkillLoss.GeneratedMSBuildEditorConfig.editorconfig
+D:\Coding Projects\NoSkillLoss\obj\Release\net472\NoSkillLoss.AssemblyInfoInputs.cache
+D:\Coding Projects\NoSkillLoss\obj\Release\net472\NoSkillLoss.AssemblyInfo.cs
+D:\Coding Projects\NoSkillLoss\obj\Release\net472\NoSkillLoss.csproj.CoreCompileInputs.cache
+D:\Coding Projects\NoSkillLoss\bin\Release\net472\NoSkillLoss.dll
+D:\Coding Projects\NoSkillLoss\bin\Release\net472\NoSkillLoss.pdb
+D:\Coding Projects\NoSkillLoss\bin\Release\net472\0Harmony.dll
+D:\Coding Projects\NoSkillLoss\bin\Release\net472\assembly_utils.dll
+D:\Coding Projects\NoSkillLoss\bin\Release\net472\assembly_valheim.dll
+D:\Coding Projects\NoSkillLoss\bin\Release\net472\BepInEx.dll
+D:\Coding Projects\NoSkillLoss\bin\Release\net472\UnityEngine.CoreModule.dll
+D:\Coding Projects\NoSkillLoss\bin\Release\net472\UnityEngine.dll
+D:\Coding Projects\NoSkillLoss\obj\Release\net472\NoSkillLoss.csproj.CopyComplete
+D:\Coding Projects\NoSkillLoss\obj\Release\net472\NoSkillLoss.dll
+D:\Coding Projects\NoSkillLoss\obj\Release\net472\NoSkillLoss.pdb

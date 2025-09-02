@@ -1,0 +1,7 @@
+{
+  "name": "CustomSkillLoss",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Customize skill loss percentages on death for each individual skill. Configure different loss rates for combat, utility, and movement skills with live config reloading.",
+  "dependencies": ["denikson-BepInExPack_Valheim-5.4.2200"]
+}

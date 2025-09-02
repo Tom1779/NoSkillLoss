@@ -1,0 +1,5 @@
+D:\Coding Projects\NoSkillLoss\obj\Debug\net472\NoSkillLoss.csproj.AssemblyReference.cache
+D:\Coding Projects\NoSkillLoss\obj\Debug\net472\NoSkillLoss.GeneratedMSBuildEditorConfig.editorconfig
+D:\Coding Projects\NoSkillLoss\obj\Debug\net472\NoSkillLoss.AssemblyInfoInputs.cache
+D:\Coding Projects\NoSkillLoss\obj\Debug\net472\NoSkillLoss.AssemblyInfo.cs
+D:\Coding Projects\NoSkillLoss\obj\Debug\net472\NoSkillLoss.csproj.CoreCompileInputs.cache
